@@ -1,0 +1,31 @@
+{
+  "admin": {
+    "password": "69aa9465c104e9193951b14c4abd541990c3a0b17a2711d60a8f974be2a013f7",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1797011086.1873596
+  },
+  "khaldi": {
+    "password": "15e2b0d3c33891ebb0f1ef609ec419420c20e320ce94c65fbc8c3312448eb225",
+    "is_admin": false,
+    "credits": 12,
+    "guilds": [
+      {
+        "guild_id": "3068207633",
+        "clan_id": "3068207633",
+        "count": 4,
+        "region": "ME",
+        "at": 1797011189.6640155
+      },
+      {
+        "guild_id": "3068207633",
+        "clan_id": "3068207633",
+        "count": 4,
+        "region": "ME",
+        "at": 1797015274.1574318
+      }
+    ],
+    "created": 1797011086.2532833
+  }
+}
